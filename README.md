@@ -11,6 +11,8 @@ Portable SKILL.md-based agent skills for Codex, Claude, and other AI coding agen
 | `i-context-engineering` | Understand context components, mechanics, and constraints in agent systems |
 | `i-legal-audit` | Audit website legal compliance for Germany — DSGVO, BDSG, DDG, TDDDG, BGB/EGBGB, PAngV, VSBG |
 | `i-legal-pages` | Generate German legal page drafts (Datenschutz, Impressum, AGB, Widerruf, Cookie-Hinweis) |
+| `i-outbox-rare-do` | Surface overlooked, unconventional angles on a task or topic and act on them — explore, or produce the requested result (create, decide, diagnose, implement, research) |
+| `i-outbox-rare-think` | Rare out-of-the-box thinking — surface overlooked questions, assumptions, and unconventional angles, each with a plan, then rank them (ideation only, not the finished deliverable) |
 | `i-premortem` | Stress-test a concrete plan or decision by assuming it failed and working backward to expose failure modes |
 | `i-prompt-engineering` | Write and optimize prompts for commands, hooks, skills, and sub-agents |
 | `i-transcreate` | Translate documents by re-authoring them so they read as natively written — transcreation, not word-for-word. Any language pair |
