@@ -1,5 +1,5 @@
 ---
-name: prompt-engineering
+name: i-prompt-engineering
 description: Use this skill when writing commands, hooks, skills for AI agents, sub-agent prompts, or any other LLM interaction, including optimizing prompts, improving LLM outputs, or designing production prompt templates.
 ---
 

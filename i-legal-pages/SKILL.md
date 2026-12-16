@@ -1,5 +1,5 @@
 ---
-name: legal-pages
+name: i-legal-pages
 description: "Use when creating or updating German legal pages for a website: Datenschutzerklärung, Impressum, AGB, Widerrufsbelehrung, and Cookie-Hinweis. Generates German-law-oriented legal page drafts with third-party tool detection and explicit legal-review warnings."
 ---
 

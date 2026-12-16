@@ -1,5 +1,5 @@
 ---
-name: context-engineering
+name: i-context-engineering
 description: Design, audit, and optimize how AI agents receive and manage context. Use when writing, editing, or optimizing commands, skills, sub-agent prompts, project instruction files, or retrieval pipelines.
 ---
 

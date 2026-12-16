@@ -1,5 +1,5 @@
 ---
-name: business-design
+name: i-business-design
 description: Use when the user wants to design a business model, validate a venture idea, or create a structured business plan. Triggered by requests like "think through a business idea", "business model", "validation plan", "Business Design", "Geschäftsidee durchdenken", "Business Model erstellen", or when a venture needs a structured thesis, Lean Canvas, hypotheses, roadmap, and decision matrix.
 ---
 
@@ -232,7 +232,7 @@ Options:
 
 - **Build validation tool:** design or implement the landing page, MVP, or experiment.
 - **Deepen due diligence:** research market, competitors, assumptions, and risks.
-- **Legal compliance check:** if the skill `legal-audit` is available, load it and audit the project according to its rules. Otherwise, note that legal compliance (Impressum, Datenschutz, AGB, cookie consent) should be reviewed separately before launch.
+- **Legal compliance check:** if the skill `i-legal-audit` is available, load it and audit the project according to its rules. Otherwise, note that legal compliance (Impressum, Datenschutz, AGB, cookie consent) should be reviewed separately before launch.
 - **Stop for now:** no further action.
 
 ---

@@ -1,5 +1,5 @@
 ---
-name: ui-audit
+name: i-ui-audit
 description: Audit visual UI quality — layout hierarchy, spacing, typography, color, consistency, and Gestalt grouping
 ---
 
@@ -13,9 +13,9 @@ Invoke this skill when a visual UI audit is requested. It should scan the projec
 
 This skill must work across Codex, Claude, and other SKILL.md-compatible agents. Do not assume slash commands, Claude-only memory files, or a specific frontend framework. Read the repository's project instructions and follow its existing build, styling, routing, and component conventions.
 
-**Difference from `ux-audit`:**
-- `ux-audit` checks **behavioral outcomes** — does the flow cause drop-off? is the user confused?
-- `ui-audit` checks **visual implementation** — is spacing consistent? is typography hierarchy clear? do controls look clickable?
+**Difference from `i-ux-audit`:**
+- `i-ux-audit` checks **behavioral outcomes** — does the flow cause drop-off? is the user confused?
+- `i-ui-audit` checks **visual implementation** — is spacing consistent? is typography hierarchy clear? do controls look clickable?
 
 This is what a designer would critique in a visual review — pixel-level, component-level quality.
 

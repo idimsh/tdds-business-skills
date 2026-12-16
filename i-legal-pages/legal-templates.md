@@ -1,6 +1,6 @@
 # Legal Templates — German Legal Page Text Blocks
 
-Reference file for the `legal-pages` skill. Contains German-law-oriented text blocks and page section templates for German legal page drafts.
+Reference file for the `i-legal-pages` skill. Contains German-law-oriented text blocks and page section templates for German legal page drafts.
 
 **Applicable law:** General Data Protection Regulation (Datenschutz-Grundverordnung, DSGVO), Federal Data Protection Act (Bundesdatenschutzgesetz, BDSG), Digital Services Act (Digitale-Dienste-Gesetz, DDG), Telecommunications Digital Services Data Protection Act (Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz, TDDDG), German Civil Code (Bürgerliches Gesetzbuch, BGB), Introductory Act to the German Civil Code (Einführungsgesetz zum Bürgerlichen Gesetzbuche, EGBGB), Price Indication Ordinance (Preisangabenverordnung, PAngV), Consumer Dispute Resolution Act (Verbraucherstreitbeilegungsgesetz, VSBG), Accessibility Strengthening Act (Barrierefreiheitsstärkungsgesetz, BFSG).
 

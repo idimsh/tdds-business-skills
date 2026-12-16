@@ -6,17 +6,17 @@ Portable SKILL.md-based agent skills for Codex, Claude, and other AI coding agen
 
 | Skill | Description |
 |---|---|
-| `accessibility-audit` | Audit and fix accessibility issues following WCAG 2.2 Level AA |
-| `business-design` | Design business models, validate venture ideas, create structured business plans |
-| `context-engineering` | Understand context components, mechanics, and constraints in agent systems |
-| `legal-audit` | Audit website legal compliance for Germany — DSGVO, BDSG, DDG, TDDDG, BGB/EGBGB, PAngV, VSBG |
-| `legal-pages` | Generate German legal page drafts (Datenschutz, Impressum, AGB, Widerruf, Cookie-Hinweis) |
-| `premortem` | Stress-test a concrete plan or decision by assuming it failed and working backward to expose failure modes |
-| `prompt-engineering` | Write and optimize prompts for commands, hooks, skills, and sub-agents |
-| `transcreate` | Translate documents by re-authoring them so they read as natively written — transcreation, not word-for-word. Any language pair |
-| `ui-audit` | Audit visual UI quality — layout, spacing, typography, color, consistency |
-| `update-deps` | Update Go and Node dependencies to their latest stable releases, majors included, adapt code to API changes, and verify with the project's own checks and vulnerability scans. Supports a dry run |
-| `ux-audit` | Audit UX against UX laws, cognitive principles, and Nielsen's heuristics |
+| `i-accessibility-audit` | Audit and fix accessibility issues following WCAG 2.2 Level AA |
+| `i-business-design` | Design business models, validate venture ideas, create structured business plans |
+| `i-context-engineering` | Understand context components, mechanics, and constraints in agent systems |
+| `i-legal-audit` | Audit website legal compliance for Germany — DSGVO, BDSG, DDG, TDDDG, BGB/EGBGB, PAngV, VSBG |
+| `i-legal-pages` | Generate German legal page drafts (Datenschutz, Impressum, AGB, Widerruf, Cookie-Hinweis) |
+| `i-premortem` | Stress-test a concrete plan or decision by assuming it failed and working backward to expose failure modes |
+| `i-prompt-engineering` | Write and optimize prompts for commands, hooks, skills, and sub-agents |
+| `i-transcreate` | Translate documents by re-authoring them so they read as natively written — transcreation, not word-for-word. Any language pair |
+| `i-ui-audit` | Audit visual UI quality — layout, spacing, typography, color, consistency |
+| `i-update-deps` | Update Go and Node dependencies to their latest stable releases, majors included, adapt code to API changes, and verify with the project's own checks and vulnerability scans. Supports a dry run |
+| `i-ux-audit` | Audit UX against UX laws, cognitive principles, and Nielsen's heuristics |
 
 ## Install
 
@@ -25,7 +25,7 @@ Portable SKILL.md-based agent skills for Codex, Claude, and other AI coding agen
 npx skills add idimsh/tdds-business-skills -y
 
 # Single skill
-npx skills add idimsh/tdds-business-skills -y --skill accessibility-audit
+npx skills add idimsh/tdds-business-skills -y --skill i-accessibility-audit
 ```
 
 ## Structure

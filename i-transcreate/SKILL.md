@@ -1,5 +1,5 @@
 ---
-name: transcreate
+name: i-transcreate
 description: "Translate a document into another language by re-authoring it so it reads as if it had been written in that language first, not mapped word for word. Produces text a native reader would never suspect was translated, with structure, numbers and verifiable data preserved. TRIGGERS: 'transcreate', 'translate properly', 'not word for word', 'this reads like a translation', 'this sounds translated', 'localize this document', 'تعريب وليس ترجمة', 'make this sound native'. Also use when reviewing an existing translation that reads like a calque, or when creating the second language of a bilingual document pair. Works for any language pair in either direction."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: ux-audit
+name: i-ux-audit
 description: Audit UX against established UX laws, cognitive principles, and Nielsen's heuristics — with actionable fixes
 ---
 
@@ -14,8 +14,8 @@ Invoke this skill when a UX audit is requested. It should scan the project autom
 This skill must work across Codex, Claude, and other SKILL.md-compatible agents. Do not assume slash commands, Claude-only memory files, or a specific frontend framework. Read the repository's project instructions and follow its existing build, routing, styling, and component conventions.
 
 **Difference from other audits:**
-- `ux-audit` checks **behavioral outcomes** — decision-making, cognition, system feedback, error handling
-- `ui-audit` checks **visual implementation** — spacing, typography, color, Gestalt grouping, visual consistency
+- `i-ux-audit` checks **behavioral outcomes** — decision-making, cognition, system feedback, error handling
+- `i-ui-audit` checks **visual implementation** — spacing, typography, color, Gestalt grouping, visual consistency
 - `cro-audit` checks **conversion effectiveness** — messaging, trust placement, funnel narrative, copy
 
 Reference sources:

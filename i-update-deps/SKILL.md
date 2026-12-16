@@ -1,5 +1,5 @@
 ---
-name: update-deps
+name: i-update-deps
 description: >-
   Update a project's dependencies to their latest stable releases, majors included, adapt the code
   to API changes, and prove it with the project's own checks and vulnerability scans. Supports Go

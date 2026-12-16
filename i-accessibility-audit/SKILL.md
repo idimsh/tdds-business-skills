@@ -1,5 +1,5 @@
 ---
-name: accessibility-audit
+name: i-accessibility-audit
 description: Audit and fix accessibility issues following WCAG 2.2 Level AA + a11y project best practices
 ---
 

@@ -1,6 +1,6 @@
 # Parity Check — Structural Comparison Of A Transcreated Pair
 
-Reference file for the `transcreate` skill. Contains a portable Python 3 script that verifies a target document mirrors its source structurally, plus the manual checks the script cannot perform.
+Reference file for the `i-transcreate` skill. Contains a portable Python 3 script that verifies a target document mirrors its source structurally, plus the manual checks the script cannot perform.
 
 **What it checks:** headings per level, tables, checkboxes, fenced code blocks, blockquotes, list items, and the set of URLs. Optionally, with `--numbers`, it compares number multisets, folding target-native digits to ASCII and normalising both files' grouping and decimal separators the same way.
 
